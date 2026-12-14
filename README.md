@@ -122,30 +122,42 @@ My-Studying-Go/
 │
 ├── 01-fundamentos/
 │   └── 01-introducao-ao-go/
-│       ├── 01-hello-world/
-│       └── 02-print-e-println/
+│       ├── 02-print-e-println/
+│       │   └── main.go
+│       ├── 03-variaveis/
+│       │   └── main.go
+│       ├── 04-constantes/
+│       │   └── main.go
+│       ├── 05-tipos-de-dados/
+│       │   └── main.go
+│       ├── 06-operacoes-matematicas/
+│       │   └── main.go
+│       ├── 07-entrada-de-dados/
+│       │   └── main.go
+│       ├── 08-scanln/
+│       │   └── main.go
+│       ├── 09-condicionais/
+│       │   └── main.go
+│       ├── 10-condicionais-else-if/
+│       │   └── main.go
+│       ├── 11-operadores-relacionais/
+│       │   └── main.go
+│       ├── 12-operadores-logicos-e-ou-nao/
+│       │   └── main.go
+│       ├── 13-switch/
+│       │   └── main.go
+│       ├── 14-for-basico/
+│       │   └── main.go
+│       └── main.go
 │
-├── 02-controle-de-fluxo/
-│
-├── 03-funcoes/
-│
-├── 04-estruturas-de-dados/
-│
-├── 05-ponteiros-e-memoria/
-│
-├── 06-structs-e-interfaces/
-│
-├── 07-concorrencia/
-│
-├── 08-projetos-praticos/
-│
+├── .idea/
 ├── .gitignore
 ├── LICENSE
 ├── go.mod
 └── README.md
 ```
 
-*Observação: a árvore representa a organização planejada. Os diretórios e conteúdos serão desenvolvidos progressivamente.*
+*Esta árvore representa os arquivos e diretórios existentes na branch `feat/studying`. Os módulos 02 a 08 continuam no planejamento e serão adicionados conforme os estudos avançarem.*
 
 ### 01 — Fundamentos
 
